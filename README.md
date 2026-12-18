@@ -1,2 +1,3 @@
-# negocio-1-7c2a6c
-Negocio 1 — site gerado
+# Negocio 1
+
+Site gerado pela Fabrica.
